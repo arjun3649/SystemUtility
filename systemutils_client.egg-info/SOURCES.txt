@@ -1,7 +1,7 @@
 pyproject.toml
-systemutils/__init__.py
-systemutils/main.py
-systemutils/systemutils.py
+systemutils_client/__init__.py
+systemutils_client/main.py
+systemutils_client/systemutils.py
 systemutils_client.egg-info/PKG-INFO
 systemutils_client.egg-info/SOURCES.txt
 systemutils_client.egg-info/dependency_links.txt
