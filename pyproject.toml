@@ -1,0 +1,16 @@
+[project]
+name = "systemutils-client"
+version = "0.1.0"
+description = "System health monitoring client that runs as a daemon and reports to a FastAPI backend"
+authors = [{ name = "Your Name", email = "your@email.com" }]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "requests",
+    "psutil",
+    "schedule",
+  
+]
+
+[project.scripts]
+systemutils-client = "systemutils_client.main:main"

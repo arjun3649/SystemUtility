@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: systemutils-client
+Version: 0.1.0
+Summary: System health monitoring client that runs as a daemon and reports to a FastAPI backend
+Author-email: Your Name <your@email.com>
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: requests
+Requires-Dist: psutil
+Requires-Dist: schedule
